@@ -245,8 +245,6 @@ class SpriteListFragment : RecyclerViewFragment<Sprite?>(), ProjectLoader.Projec
     override fun getDeleteAlertTitleId() = R.plurals.delete_sprites
 
     override fun deleteItems(selectedItems: List<Sprite?>) {
-        // TODO after the undo: wrong thumbnail -> background image is shown. So i guess the
-        //  wrong resources are taken
         prepareUndo(selectedItems.isNotEmpty())
         setShowProgressBar(true)
         var deletedItemsCount = 0
